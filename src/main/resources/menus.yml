@@ -1,0 +1,86 @@
+menus:
+  main:
+    title: "&fLiman Menüsü"
+    glyph: "\uE000"
+  bilgi:
+    title: "&fOyun Rehberi"
+    glyph: "\uE001"
+  kaptan:
+    title: "&fKaptan"
+    glyph: "\uE002"
+  claim:
+    title: "&fClaim ve Kota"
+    glyph: "\uE003"
+  build:
+    title: "&fOto-Build ve Şablon"
+    glyph: "\uE004"
+  spawner:
+    title: "&fSpawner ve Hazne"
+    glyph: "\uE005"
+  sat:
+    title: "&fEl Sat"
+    glyph: "\uE006"
+  balik:
+    title: "&fBalık Tüccarı"
+    glyph: "\uE007"
+  binek:
+    title: "&fDeniz Atı"
+    glyph: "\uE008"
+  ihale:
+    title: "&fİhale"
+    glyph: "\uE009"
+bilgi:
+  s0:
+    title: "&eHibrit Kara + Deniz"
+    lines:
+      - "&7Merkez Liman güvenli: ticaret ve döküm."
+      - "&7Denizde Titanyum (turkuaz terracotta) kaz,"
+      - "&7batıkları ve dip sandıklarını yağmala."
+      - "&eEğil + F &7= oyun menüsü"
+  s1:
+    title: "&ePublic Claim"
+    lines:
+      - "&7Her claim herkese açıktır."
+      - "&7Sandık, kapı, panel ve spawner kilitlidir."
+      - "&7Patlama, sıvı ve piston korumalıdır."
+  s2:
+    title: "&eAFK Üretim"
+    lines:
+      - "&7Claim içinde KİM durursa dursun üretim ilerler."
+      - "&7Hazneyi yalnız sahip ve ortaklar açar."
+  s3:
+    title: "&eSpawner ve El Sat"
+    lines:
+      - "&7Spawner coin ile alınır; mob doğmadan"
+      - "&7ganimet hazneye akar. Hazneden al, elden sat."
+      - "&7Günlük limit üstü satış %25 öder."
+  s4:
+    title: "&eOto-Build"
+    lines:
+      - "&7Hazır modül veya kendi şablonun."
+      - "&7Bloklar envanterinden tüketilir."
+      - "&7Çekirdek: yontulmuş taş tuğla (sağ tık)."
+  s5:
+    title: "&eBalıkçılık"
+    lines:
+      - "&7Olta 4 kademe yükselir."
+      - "&6%1+ &7efsanevi savaş balığı."
+      - "&7Sağ tık: güç. Bekleme süresi var."
+  s6:
+    title: "&eKaptan-1 ve 2"
+    lines:
+      - "&aKaptan-1: &7rastgele denize açıl, claim al."
+      - "&9Kaptan-2: &7belirli günlerde fırtına eventi,"
+      - "&7açık PvP, boss, dip sandıkları."
+  s7:
+    title: "&eSavaş ve Ölüm"
+    lines:
+      - "&cSavaştayken çıkarsan orada ölürsün."
+      - "&cOlta dahil HER ŞEY düşer."
+      - "&7Oyun dünyasında tek komut: /hub"
+  s8:
+    title: "&eİhale"
+    lines:
+      - "&7Elindeki eşyayı açık artırmaya koy."
+      - "&7Teklif parası emanette tutulur."
+      - "&7Kazanılan eşya teslim kutusuna gelir. %5 vergi."

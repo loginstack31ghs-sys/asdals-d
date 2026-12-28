@@ -1,0 +1,28 @@
+# Gerçek haritayla değiştirmek: sunucu kapalıyken dünya klasörünü koy, world-name'i eşle.
+worlds:
+  lobby:
+    world-name: lobi          # mevcut lobi dünyan varsa aynen kullanılır
+    role: LOBBY
+    enabled: true
+    border: 0               # 0 = mevcut lobinin sınırına dokunma
+    template-type: HARBOR
+    spawn-offset: {x: 0.5, y: 65, z: 0.5}
+  kaptan1:
+    world-name: kaptan1
+    role: RTP
+    enabled: true
+    pvp: true
+    border: 4000
+    rtp-bounds: {min: 200, max: 1800}
+    template-type: OCEAN
+    spawn-offset: {x: 0.5, y: 65, z: 0.5}
+    safe-radius: 30
+  kaptan2:
+    world-name: kaptan2
+    role: EVENT
+    enabled: true
+    pvp: true
+    border: 1000
+    template-type: STORM
+    spawn-offset: {x: 0.5, y: 65, z: 0.5}
+    safe-radius: 30

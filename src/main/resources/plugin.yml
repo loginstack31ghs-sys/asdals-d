@@ -1,0 +1,17 @@
+name: SeaSMP
+version: 1.0.0
+main: me.seasmp.SeaSMP
+api-version: '1.21.11'
+# Multiverse'ten ÖNCE yüklenir ki demo jeneratörü restart'ta hazır olsun.
+loadbefore: [Multiverse-Core]
+commands:
+  bilgi: {description: Oyun rehberi}
+  kaptan: {description: Kaptan menüsü}
+  hub: {description: Lobiye dön}
+  menu: {description: Ana menü (lobi)}
+  smp: {description: Yönetim, permission: seasmp.admin}
+permissions:
+  seasmp.admin: {default: op}
+  seasmp.bypass.commands: {default: op}
+  seasmp.bypass.protect: {default: op}
+  seasmp.bypass.combat: {default: false}

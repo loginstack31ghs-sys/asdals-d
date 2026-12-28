@@ -1,0 +1,83 @@
+autosave-seconds: 120
+travel-cooldown-seconds: 5
+inventory-separation: true      # lobi ve oyun envanteri ayrı
+force-demo-generator: false
+# Multiverse-Core 5 sözdizimi - sunucunda DOĞRULA. Boş bırakırsan çalışmaz.
+multiverse-import-command: "mv import {world} normal --generator SeaSMP:{template}"
+
+resource-pack:
+  url: ""        # zip'in doğrudan indirme linki
+  sha1: ""       # tools/build_pack.py çıktısı
+  required: false
+
+captain:
+  coat: BLUE_TERRACOTTA
+  hat: RED_TERRACOTTA
+  hologram: "&6&lKAPTAN\n&7Sağ tıkla, denize açıl"
+
+combat:
+  seconds: 20
+  exempt-kick-reasons: ["server closed", "sunucu kapan", "[admin]"]
+
+claim: {price: 500, base-limit: 2}
+build: {blocks-per-tick: 40, max-side: 16, missing-block-price: 6}
+
+modules:
+  kubbe: {name: Ana Kubbe, price: 3000}
+  duman: {name: Duman Odası, price: 1000}
+  dokum: {name: Döküm Salonu, price: 2500}
+  tup: {name: Oksijen ve Tüp İstasyonu, price: 1500}
+  infaz: {name: İnfaz Haznesi, price: 5000}
+  depo: {name: Depo ve Ayrıştırma, price: 4000}
+  raf: {name: Kurutucu Raf, price: 1000}
+  garaj: {name: Binek Garajı, price: 3000}
+
+spawner:
+  interval-seconds: 30
+  max-per-claim: 8
+  vault-cap: 5000
+  types:
+    Zombi:   {price: 5000,  drop: ROTTEN_FLESH, min: 1, max: 2, xp: 3}
+    Orumcek: {price: 9000,  drop: STRING,       min: 1, max: 2, xp: 3}
+    Iskelet: {price: 12000, drop: BONE,         min: 1, max: 2, xp: 4}
+    Blaze:   {price: 40000, drop: BLAZE_ROD,    min: 1, max: 1, xp: 8}
+
+sell:
+  daily-soft-cap: 25000   # üstü %25 öder
+  items:
+    COD: 4
+    SALMON: 6
+    COOKED_COD: 6
+    COOKED_SALMON: 9
+    ROTTEN_FLESH: 3
+    LEATHER: 6
+    STRING: 5
+    BONE: 6
+    BLAZE_ROD: 22
+    DRIED_KELP: 1
+    EMERALD: 40
+  custom:
+    titanium_raw: 30
+    titanium_ingot: 90
+
+fishing:
+  legend-base: 0.01
+  legend-per-tier: 0.0025
+  legend-price: 750
+  buff-cooldown-seconds: 120
+  afk-limit: 25
+  rod-prices: [500, 2500, 10000, 40000]
+
+auction: {duration-minutes: 60, max-per-player: 3, tax-percent: 5}
+shop: {tube: 60, booster: 2500}
+mount: {price: 7500}
+
+event:
+  timezone: Europe/Istanbul
+  days: [WEDNESDAY, SATURDAY, SUNDAY]
+  hour: 21
+  duration-minutes: 30
+  boss-distance: 70
+  boss-health: 600
+  chests: 6
+  reward-pool: 6000
