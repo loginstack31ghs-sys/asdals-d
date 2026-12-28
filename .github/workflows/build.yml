@@ -1,0 +1,27 @@
+name: build
+on: [push, workflow_dispatch]
+
+jobs:
+  jar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Telefondan sadece zip yüklediysen burada açılır
+      - name: Zip varsa ac
+        run: |
+          if [ ! -f pom.xml ]; then unzip -o SeaSMP-github.zip; fi
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Derle
+        run: mvn -B -U package
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: SeaSMP-jar
+          path: target/SeaSMP-*.jar
+          if-no-files-found: error
